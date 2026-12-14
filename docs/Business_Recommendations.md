@@ -4,7 +4,7 @@ Based on the findings from the Business Intelligence analysis, the following rec
 
 ## 1. Optimize Inventory Management
 
-Increase inventory availability for high-performing product categories such as **Health & Beauty** and **Watches & Gifts** to reduce stock shortages and capitalize on strong customer demand.
+Use both revenue and sales volume when planning inventory. Maintain availability in high-revenue categories such as **Health & Beauty** and **Watches & Gifts**, while also monitoring high-volume categories such as **Bed, Bath & Table**. This helps balance revenue contribution with observed customer demand.
 
 
 

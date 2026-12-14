@@ -1,8 +1,8 @@
-# Business Sales Dashboard Insights
+﻿# Business Sales Dashboard Insights
 
-## Executive Overview
+## Executive Summary
 
-The Executive Overview provides a high-level summary of the company's business performance through key performance indicators (KPIs) and monthly revenue trends.
+The Executive Summary provides a high-level summary of the company's business performance through key performance indicators (KPIs) and monthly revenue trends.
 
 ### Key Findings
 
@@ -14,38 +14,60 @@ The Executive Overview provides a high-level summary of the company's business p
 
 ## Sales Analysis
 
-The Sales Analysis page provides insights into product performance, regional sales distribution, and customer payment preferences.
+The Sales Analysis page examines product category performance, regional revenue distribution and customer payment preferences.
 
-### Product Performance
+### Product Performance by Revenue
 
-The **Health & Beauty** category generated the highest revenue, contributing approximately **BRL 1.44 million**, making it the company's best-performing product category.
+The **Health & Beauty** category generated the highest revenue at approximately **BRL 1.44 million**.
 
-The **Watches & Gifts** category ranked second with approximately **BRL 1.30 million** in revenue.
+The **Watches & Gifts** category ranked second with approximately **BRL 1.31 million**.
 
-Among the Top 10 product categories, **Garden Tools** ranked tenth, generating approximately **BRL 0.58 million**.
+Among the Top 10 categories, **Garden Tools** ranked tenth, generating approximately **BRL 0.58 million**.
+
+### Product Performance by Units Sold
+
+A second ranking compares product categories by the number of order-item records sold.
+
+The leading categories were:
+
+| Product Category | Units Sold (approx.) |
+|---|---:|
+| Bed, Bath & Table | 11.1K |
+| Health & Beauty | 9.7K |
+| Sports & Leisure | 8.6K |
+| Furniture & Decor | 8.3K |
+| Computers & Accessories | 7.8K |
+| Housewares | 7.0K |
+| Watches & Gifts | 6.0K |
+| Telephony | 4.5K |
+| Garden Tools | 4.3K |
+| Auto | 4.2K |
+
+Bed, Bath & Table led in units sold, while Health & Beauty led in revenue. This demonstrates why sales volume and revenue should be evaluated separately.
+
+The Units Sold measure counts order-item records, with each order-item row treated as one unit.
 
 ### Geographic Performance
 
 São Paulo (**SP**) generated the highest revenue at approximately **BRL 5.9 million**, followed by Rio de Janeiro (**RJ**) and Minas Gerais (**MG**).
 
-These findings suggest that revenue is concentrated within Brazil's largest economic regions.
+These findings indicate that revenue is concentrated among a small number of Brazilian states.
 
 ### Customer Payment Behaviour
 
-Credit Cards accounted for approximately **74%** of all payments, making them the preferred payment method.
+Credit Cards accounted for approximately **73.92%** of payments.
 
-Boleto represented **19%** of transactions, while Vouchers accounted for **5%**.
+Boleto represented approximately **19.04%**, while Vouchers accounted for approximately **5.56%**.
 
-These results indicate that customers strongly prefer electronic card payments.
+Credit cards were therefore the dominant payment method in the observed transactions.
 
+### Key Business Insights
 
-## Key Business Insights
-
-- Revenue is concentrated among a small number of high-performing product categories.
-- São Paulo serves as the marketplace's strongest revenue-generating region.
-- Credit Cards dominate customer payment preferences.
-- The marketplace demonstrates consistent revenue growth throughout the observed period.
-
+- Health & Beauty generated the highest revenue among product categories.
+- Bed, Bath & Table recorded the highest units sold.
+- Revenue and sales volume rankings differ, providing complementary views of product performance.
+- São Paulo was the strongest revenue-generating state.
+- Credit cards dominated the payment distribution.
 ## Customer Satisfaction Analysis: Delivery Time vs. Review Score
 **Objective**
 
@@ -57,7 +79,7 @@ A clustered column chart comparing Average Review Score across Delivery Time Gro
 
 **Findings**
 
-The analysis indicates that average customer review scores decrease steadily as delivery time increases. Customers who received their orders within shorter delivery periods generally reported higher satisfaction than customers who experienced longer delivery times. This pattern suggests a negative association between delivery time and customer satisfaction.
+The analysis indicates that average customer review scores generally decrease as delivery time increases. Customers who received their orders within shorter delivery periods generally reported higher satisfaction than customers who experienced longer delivery times. This pattern suggests a negative association between delivery time and customer satisfaction.
 
 
 **Limitation**

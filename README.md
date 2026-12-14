@@ -1,48 +1,45 @@
-# 🛒 Brazilian E-Commerce Business Intelligence Dashboard
+﻿# Brazilian E-Commerce Business Intelligence Dashboard
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-Data%20Visualization-F2C811?logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-Analytics-blue)
 ![Power Query](https://img.shields.io/badge/Power%20Query-ETL-green)
-![Business Intelligence](https://img.shields.io/badge/Business-Intelligence-purple)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
-## 📖 Project Overview
+## Project Overview
 
-This project presents a Business Intelligence dashboard developed using the Brazilian E-Commerce Public Dataset by Olist. The objective was to transform raw transactional data into actionable business insights that support strategic decision-making.
+This project presents a Business Intelligence dashboard developed using the Brazilian E-Commerce Public Dataset by Olist.
 
-Rather than focusing solely on dashboard development, the project followed the complete Business Intelligence lifecycle—from understanding the business problem and preparing the data to building an interactive dashboard and communicating evidence-based recommendations.
+The objective was to transform transactional data into actionable insights about sales performance, product categories, regional revenue, payment behaviour, and customer satisfaction.
 
+The project follows the Business Intelligence lifecycle, including data preparation, data modelling, exploratory analysis, dashboard development, insight communication, and business recommendations.
 
+## Business Objectives
 
-## 🎯 Business Objectives
-
-The project aimed to answer the following business questions:
+The analysis addresses the following business questions:
 
 - Which product categories generate the highest revenue?
+- Which product categories record the highest sales volume?
 - Which Brazilian states contribute the most revenue?
 - How do customers prefer to pay?
 - What is the overall level of customer satisfaction?
 - Is delivery time associated with customer satisfaction?
 
-
-
-## 🛠 Tools & Technologies
+## Tools and Technologies
 
 - Microsoft Power BI
 - Power Query
 - DAX (Data Analysis Expressions)
-- Data Modeling
+- Python
+- Pandas and NumPy
+- Jupyter Notebook
 - Microsoft Excel
-- Git & GitHub
-- VS Code (Documentation)
+- Git and GitHub
 
+## Dataset
 
+**Source:** Brazilian E-Commerce Public Dataset by Olist.
 
-## 📂 Dataset
-
-**Dataset:** Brazilian E-Commerce Public Dataset by Olist
-
-The dataset contains information on:
+The dataset contains information about:
 
 - Orders
 - Customers
@@ -52,158 +49,148 @@ The dataset contains information on:
 - Reviews
 - Geolocation
 
+The analysis uses cleaned datasets prepared during the data preparation stage.
 
+## Dashboard Pages
 
-## 📊 Dashboard Pages
+### Page 1 — Executive Summary
 
-### Page 1 — Executive Sales Overview
+Provides a high-level overview of business performance.
 
-Provides an executive summary of business performance through KPIs and sales trends.
-
-**KPIs**
+**Key Performance Indicators:**
 
 - Total Revenue
 - Total Orders
 - Total Customers
 - Total Sellers
-- Average Review Score
+- Average Customer Review Score
 
-Visualizations include:
+**Visualization:**
 
 - Monthly Revenue Trend
-- Revenue by Product Category
-- Revenue by State
+
+### Page 2 — Sales Analysis
+
+Examines product category performance, regional revenue, and customer payment preferences.
+
+**Visualizations:**
+
+- Top 10 Product Categories by Revenue
+- Top 10 Product Categories by Units Sold
+- Top 10 Revenue by State
 - Payment Method Distribution
 
+**Key Findings:**
 
+- Health & Beauty generated the highest category revenue at approximately BRL 1.44 million.
+- Watches & Gifts ranked second at approximately BRL 1.31 million.
+- Bed, Bath & Table recorded the highest sales volume at approximately 11.1K order-item records.
+- Health & Beauty ranked second in sales volume at approximately 9.7K order-item records.
+- São Paulo generated the highest state revenue at approximately BRL 5.9 million.
+- Credit cards represented approximately 73.92% of payments.
 
-### Page 2 — Customer Satisfaction Analysis
+The revenue and units-sold rankings provide complementary perspectives on category performance. Units sold are measured by counting order-item records, with each row treated as one unit.
 
-Focuses on understanding customer experience.
+### Page 3 — Customer Insights
 
-Visualizations include:
+Examines customer satisfaction and its relationship with delivery performance.
+
+**Visualizations:**
 
 - Review Score Distribution
-- Average Review Score
+- Average Customer Review Score
 - Delivery Time vs Customer Satisfaction
 
-The analysis investigates whether delivery performance is associated with customer satisfaction while acknowledging that correlation does not imply causation.
+The delivery analysis compares average review scores across delivery-time groups using valid delivery records.
 
+The results indicate that average review scores generally decrease as delivery time increases. This is an observed association and does not establish causation.
 
-
-### Page 3 — *(Future Enhancement)*
-
-This page is reserved for advanced customer analytics, seller performance, or predictive insights as future project extensions.
-
-
-
-## 📈 Key Business Insights
+## Key Business Insights
 
 ### Sales Performance
 
-- Health & Beauty generated the highest revenue.
-- Watches & Gifts ranked second among product categories.
-- São Paulo (SP) contributed the highest revenue, followed by Rio de Janeiro (RJ) and Minas Gerais (MG).
+- Health & Beauty was the highest revenue-generating product category.
+- Bed, Bath & Table recorded the highest units sold.
+- Revenue and sales-volume rankings differed, showing the importance of examining both measures.
+- São Paulo was the leading state by revenue.
 
-### Customer Payments
+### Customer Payment Behaviour
 
-- Credit Card accounted for approximately 74% of all payments.
-- Boleto represented about 19%.
-- Voucher payments accounted for approximately 5%.
+- Credit cards accounted for approximately 73.92% of payments.
+- Boleto represented approximately 19.04%.
+- Vouchers accounted for approximately 5.56%.
 
 ### Customer Satisfaction
 
-- Customers reported an average review score of approximately **4.08 / 5**.
-- Most customers awarded five-star ratings.
-- One-star reviews represented a notable minority that requires further investigation.
+- The average customer review score was approximately 4.09 out of 5.
+- Five-star reviews represented the largest review group.
+- One-star reviews provide an opportunity for further investigation.
 
 ### Delivery Performance
 
-Analysis showed that average customer review scores generally decreased as delivery time increased.
+Average review scores generally declined across longer delivery-time groups. Other factors, including product quality, seller communication, packaging, and customer expectations, may also influence satisfaction.
 
-This suggests an association between delivery performance and customer satisfaction; however, the analysis does not establish causation.
+## Business Recommendations
 
+- Use both revenue and sales volume when planning category-level inventory.
+- Maintain attention on high-revenue categories such as Health & Beauty and Watches & Gifts.
+- Monitor demand in high-volume categories such as Bed, Bath & Table.
+- Strengthen regional sales strategies while investigating opportunities in lower-performing states.
+- Maintain a reliable credit card payment experience while improving alternative payment methods.
+- Investigate delivery delays and operational bottlenecks.
+- Analyze low-rated reviews alongside seller and delivery information.
+- Improve the quality and consistency of delivery records.
 
+## Limitations
 
-## 💡 Business Recommendations
+- The analysis identifies associations and does not establish causation.
+- Customer satisfaction may be influenced by factors beyond delivery performance.
+- Records with missing or inconsistent delivery timestamps were excluded from the relevant delivery analysis.
+- Units sold represent order-item records rather than verified physical quantities.
+- Product performance is analyzed at category level; the dataset does not provide descriptive individual product names for ranking.
 
-- Continue improving delivery performance to enhance customer satisfaction.
-- Investigate one-star reviews using customer comments and complaint categories.
-- Monitor operational bottlenecks causing long delivery times.
-- Strengthen logistics in lower-performing regions.
-- Continue promoting preferred payment methods while improving alternative payment experiences.
+## Skills Demonstrated
 
-
-
-## ⚠ Limitations
-
-- Correlation does not imply causation.
-- Customer satisfaction may also be influenced by product quality, seller communication, pricing, packaging, and customer expectations.
-- Some delivery records contained missing or inconsistent dates and were excluded from delivery performance analysis through a valid delivery subset.
-
-
-
-## 📚 Skills Demonstrated
-
-- Business Intelligence
-- Data Cleaning
-- Data Modeling
-- DAX
-- Power Query
-- Dashboard Design
+- Business Intelligence and Reporting
+- Data Cleaning and Preparation
+- Data Modelling
+- Exploratory Data Analysis
+- Power Query and DAX
 - KPI Development
-- Customer Analytics
-- Sales Analytics
+- Dashboard Design
+- Sales and Customer Analytics
+- Data Visualization
 - Data Storytelling
-- Business Reporting
-- Evidence-Based Decision Making
+- Evidence-Based Business Recommendations
 
+## Project Cover
 
+![Brazilian E-Commerce Business Intelligence Dashboard](images/project_cover.png)
 
-## 🎓 Key Lessons Learned
+## Dashboard Pages
 
-This project reinforced several important Business Intelligence principles:
+### 1. Executive Summary
 
-- Understand the business before building dashboards.
-- Data modeling is the foundation of accurate reporting.
-- Relationships and filter propagation directly affect analytical results.
-- Every visualization should answer a business question.
-- Correlation should never be interpreted as causation without supporting evidence.
-- Documentation is an essential part of every BI project.
+![Executive Summary Dashboard](images/dashboard1.png)
 
+### 2. Sales Analysis
 
+![Sales Analysis Dashboard](images/dashboard2.png)
 
-## 📷 Dashboard Preview
+### 3. Customer Insights
 
-![Executive Dashboard](images/dashboard1.png)
+![Customer Insights Dashboard](images/dashboard3.png)
 
-![Customer Satisfaction Dashboard](images/dashboard2.png)
-
-![Operations Dashboard](images/dashboard3.png)
-
-- Executive Dashboard
-- Customer Satisfaction Dashboard
-- Additional Analytics Dashboard
-
-# Outputs
-
-This folder contains outputs generated during exploratory data analysis.
-
-## charts/
-Contains visualizations exported from Python during EDA.
-
-## reports/
-Contains exported summary tables and statistical reports used during analysis.
-
-## Installation
+## Installation and Reproducibility
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/Business-Sales-Dashboard.git
+git clone https://github.com/deewanjala/Brazilian-Ecommerce-BI-Dashboard.git
+cd Brazilian-Ecommerce-BI-Dashboard
 ```
 
-Install the required Python packages:
+Install the Python dependencies:
 
 ```bash
 pip install -r requirements.txt
@@ -211,25 +198,34 @@ pip install -r requirements.txt
 
 Open the notebooks in Jupyter Notebook or Visual Studio Code.
 
+The Power BI report is available in:
 
+`dashboards/Business_Sales_Dashboard.pbix`
 
-## 🚀 Future Improvements
+Open it using Microsoft Power BI Desktop.
 
-- Publish dashboard using Power BI Service.
-- Add drill-through pages.
-- Implement dynamic tooltips.
-- Introduce time intelligence measures.
-- Perform predictive customer satisfaction analysis.
+## Key Lessons Learned
+
+- **Data Preparation:** Clean and validate multiple related datasets before building analytical models.
+- **Data Modelling:** Establish appropriate table relationships and understand filter propagation in Power BI.
+- **DAX:** Develop measures to calculate business KPIs and support interactive analysis.
+- **Business Analysis:** Evaluate revenue, sales volume, geographic performance, and customer behaviour using complementary metrics.
+- **Data Storytelling:** Translate analytical findings into clear visualizations and actionable business recommendations.
+- **Analytical Integrity:** Distinguish observed associations from causal relationships and communicate data limitations.
+## Future Improvements
+
+- Publish the dashboard using Power BI Service.
+- Add drill-through pages and dynamic tooltips.
 - Develop seller performance analytics.
+- Extend customer retention and purchasing behaviour analysis.
+- Explore predictive customer satisfaction analysis.
 
-
-
-## 👩‍💻 Author
+## Author
 
 **Diana Wanjala**
 
-Bachelor of Science in Statistics & Information Technology
+BSc Statistics and Information Technology
 
-Aspiring Business Intelligence Analyst | Data Analyst | Analytics Enthusiast|Data Scientist
+Data Analytics | Business Intelligence | Applied Statistics
 
 *"Understand the business. Understand the data. Then build the dashboard."*

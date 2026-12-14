@@ -8,3 +8,7 @@ __pycache__/
 .vscode/
 
 .DS_Store
+
+# Local documentation backups
+*-before-update.md
+*-before-dashboard-update.md
