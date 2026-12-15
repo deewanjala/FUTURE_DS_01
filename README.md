@@ -186,8 +186,8 @@ Average review scores generally declined across longer delivery-time groups. Oth
 Clone the repository:
 
 ```bash
-git clone https://github.com/deewanjala/Brazilian-Ecommerce-BI-Dashboard.git
-cd Brazilian-Ecommerce-BI-Dashboard
+git clone https://github.com/deewanjala/FUTURE_DS_01.git
+cd FUTURE_DS_01
 ```
 
 Install the Python dependencies:
